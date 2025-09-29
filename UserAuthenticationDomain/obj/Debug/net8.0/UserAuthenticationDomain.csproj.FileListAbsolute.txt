@@ -1,0 +1,11 @@
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\bin\Debug\net8.0\UserAuthenticationDomain.deps.json
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\bin\Debug\net8.0\UserAuthenticationDomain.dll
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\bin\Debug\net8.0\UserAuthenticationDomain.pdb
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.AssemblyInfoInputs.cache
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.AssemblyInfo.cs
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.csproj.CoreCompileInputs.cache
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.dll
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\refint\UserAuthenticationDomain.dll
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\UserAuthenticationDomain.pdb
+C:\Users\skumar\Documents\StudentManagementMicroservices\UserAuthentication\UserAuthenticationDomain\obj\Debug\net8.0\ref\UserAuthenticationDomain.dll

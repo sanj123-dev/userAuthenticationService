@@ -1,0 +1,7 @@
+# Visual Studio
+.vs/
+*.vsidx
+
+# JetBrains IDEs (IntelliJ, Rider, etc.)
+.idea/
+*.iml
